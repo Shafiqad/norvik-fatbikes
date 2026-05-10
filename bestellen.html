@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bestellen — Norvik Fatbikes</title>
+<link rel="stylesheet" href="styles.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">N</span>
+      <span class="logo-text">NORVIK<small>FATBIKES</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html#modellen">Modellen</a>
+      <a href="index.html#accessoires">Accessoires</a>
+      <a href="index.html#service">Service</a>
+      <a href="index.html#over">Over ons</a>
+    </nav>
+    <a href="index.html" class="btn btn-ghost nav-cta">← Terug</a>
+  </div>
+</header>
+
+<section class="order-hero">
+  <div class="container">
+    <h1>Bestel je Norvik</h1>
+    <p>Gratis bezorgd binnen 5 werkdagen. 14 dagen proefrijden, geen vragen.</p>
+  </div>
+</section>
+
+<section class="order-wrap">
+  <div class="container order-grid">
+
+    <form class="order-form" id="orderForm" novalidate>
+      <h2>Jouw bestelling</h2>
+      <p>Vul je gegevens in en wij regelen de rest.</p>
+
+      <fieldset class="fieldset">
+        <legend>1. Kies je model</legend>
+        <div class="model-picker">
+          <label class="pick">
+            <input type="radio" name="model" value="urban" data-price="1499" />
+            <strong>Urban</strong>
+            <small>Voor de stad</small>
+            <em>€ 1.499</em>
+          </label>
+          <label class="pick">
+            <input type="radio" name="model" value="trail" data-price="1899" checked />
+            <strong>Trail</strong>
+            <small>All-terrain</small>
+            <em>€ 1.899</em>
+          </label>
+          <label class="pick">
+            <input type="radio" name="model" value="coast" data-price="2299" />
+            <strong>Coast</strong>
+            <small>Strand & duin</small>
+            <em>€ 2.299</em>
+          </label>
+        </div>
+
+        <div class="field" style="margin-top:18px">
+          <label for="color">Kleur</label>
+          <select id="color" name="color">
+            <option>Mat zwart</option>
+            <option>Oranje</option>
+            <option>Wit</option>
+            <option>Diepblauw</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <fieldset class="fieldset">
+        <legend>2. Voeg accessoires toe</legend>
+        <div class="acc-picker">
+          <label class="acc-pick">
+            <input type="checkbox" name="acc" value="snellader" data-price="89" />
+            <span class="acc-pick-text"><b>Snellader 4A</b><span>4 uur volledig opgeladen</span></span>
+            <span class="acc-pick-price">€ 89</span>
+          </label>
+          <label class="acc-pick">
+            <input type="checkbox" name="acc" value="accu" data-price="449" />
+            <span class="acc-pick-text"><b>Reserve-accu 48V</b><span>Verdubbel je actieradius</span></span>
+            <span class="acc-pick-price">€ 449</span>
+          </label>
+          <label class="acc-pick">
+            <input type="checkbox" name="acc" value="slot" data-price="79" />
+            <span class="acc-pick-text"><b>Hangslot Pro</b><span>ART-gekeurd cat. 4</span></span>
+            <span class="acc-pick-price">€ 79</span>
+          </label>
+          <label class="acc-pick">
+            <input type="checkbox" name="acc" value="helm" data-price="119" />
+            <span class="acc-pick-text"><b>Helm met LED</b><span>Verstelbaar, ventilerend</span></span>
+            <span class="acc-pick-price">€ 119</span>
+          </label>
+          <label class="acc-pick">
+            <input type="checkbox" name="acc" value="drager" data-price="69" />
+            <span class="acc-pick-text"><b>Bagagedrager</b><span>Aluminium, 25 kg</span></span>
+            <span class="acc-pick-price">€ 69</span>
+          </label>
+          <label class="acc-pick">
+            <input type="checkbox" name="acc" value="display" data-price="149" />
+            <span class="acc-pick-text"><b>Display upgrade</b><span>Kleurendisplay met GPS</span></span>
+            <span class="acc-pick-price">€ 149</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="fieldset">
+        <legend>3. Jouw gegevens</legend>
+        <div class="field-row">
+          <div class="field">
+            <label for="firstname">Voornaam</label>
+            <input type="text" id="firstname" name="firstname" required />
+          </div>
+          <div class="field">
+            <label for="lastname">Achternaam</label>
+            <input type="text" id="lastname" name="lastname" required />
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="field">
+          <label for="phone">Telefoon</label>
+          <input type="tel" id="phone" name="phone" />
+        </div>
+      </fieldset>
+
+      <fieldset class="fieldset">
+        <legend>4. Bezorgadres</legend>
+        <div class="field-row">
+          <div class="field">
+            <label for="postcode">Postcode</label>
+            <input type="text" id="postcode" name="postcode" placeholder="1234 AB" required />
+          </div>
+          <div class="field">
+            <label for="house">Huisnummer</label>
+            <input type="text" id="house" name="house" required />
+          </div>
+        </div>
+        <div class="field">
+          <label for="street">Straat</label>
+          <input type="text" id="street" name="street" required />
+        </div>
+        <div class="field">
+          <label for="city">Plaats</label>
+          <input type="text" id="city" name="city" required />
+        </div>
+        <div class="field">
+          <label for="notes">Opmerking (optioneel)</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Liefst voor 18:00 bezorgen..."></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset class="fieldset">
+        <legend>5. Bevestig</legend>
+        <label class="field-check">
+          <input type="checkbox" required />
+          <span>Ik ga akkoord met de algemene voorwaarden en het privacybeleid.</span>
+        </label>
+        <label class="field-check" style="margin-top:10px">
+          <input type="checkbox" />
+          <span>Houd me op de hoogte van nieuwe modellen en aanbiedingen.</span>
+        </label>
+      </fieldset>
+
+      <button type="submit" class="btn btn-primary" style="width:100%;padding:18px;font-size:16px">
+        Plaats bestelling →
+      </button>
+    </form>
+
+    <aside class="summary" id="summary">
+      <h3>Overzicht</h3>
+      <div id="sumLines"></div>
+      <div class="sum-total">
+        <span>Totaal</span>
+        <span id="sumTotal">€ 0</span>
+      </div>
+      <ul class="sum-perks">
+        <li>✓ Gratis bezorgd</li>
+        <li>✓ 2 jaar garantie</li>
+        <li>✓ 14 dagen proefrijden</li>
+        <li>✓ Achteraf betalen mogelijk</li>
+      </ul>
+    </aside>
+
+  </div>
+</section>
+
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <div class="modal-icon">✓</div>
+    <h3>Bedankt voor je bestelling!</h3>
+    <p>We sturen je binnen een paar minuten een bevestiging per e-mail. Je Norvik wordt binnen 5 werkdagen bezorgd.</p>
+    <a href="index.html" class="btn btn-primary">Terug naar home</a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-bot">
+    <small>© 2026 Norvik Fatbikes. Alle rechten voorbehouden.</small>
+    <small><a href="#">Privacy</a> · <a href="#">Voorwaarden</a> · <a href="#">Cookies</a></small>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
